@@ -2,7 +2,6 @@
 Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și
 algoritmică
 ## Tehnologii și limbaje
-4
 * **Limbaje:** C, C++, Python, SQL
 * **Tehnologii:** Git, GitHub, Code::Blocks, VS Code, Linux
 * **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte
