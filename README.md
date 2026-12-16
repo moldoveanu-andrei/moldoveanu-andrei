@@ -1,4 +1,4 @@
-# Salut! Sunt [Prenume Nume]
+# Salut! Sunt [Andrei Moldoveanu]
 Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și
 algoritmică
 ## Tehnologii și limbaje
@@ -8,7 +8,7 @@ algoritmică
 * **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte
 ## Educație
 * **2025 – Prezent:** Studii de Licență în Informatică, **UPG Ploiești**
-* **2021 – 2025:** Colegiul Național *Numele Liceului* – Profil *Nume profil*
+* **2021 – 2025:** Colegiul Național *Elie Radu* – Profil *mate-info*
 ## Proiecte Principale
 1. **[Sistem de Gestiune Studenți (C)](https://github.com/USERNAME_TAU/portofoliu-proiecte)** –
 Aplicație consolă cu alocare dinamică a memoriei și fișiere binare.
@@ -16,5 +16,5 @@ Aplicație consolă cu alocare dinamică a memoriei și fișiere binare.
 algoritmului Minimax.
 <!-- de adaugat Proiectul de BD -->
 ## Contact
-* **e-mail:** prenume.nume@exemplu.com
-* **LinkedIn:** [linkedin.com/in/profilul-tau]
+* **e-mail:** andymol125@gmail.com
+* **LinkedIn:** [https://ro.linkedin.com/in/andrei-moldoveanu-791a593ba]
